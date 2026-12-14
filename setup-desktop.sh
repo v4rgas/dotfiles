@@ -71,7 +71,7 @@ fi
 if command -v gsettings >/dev/null && [[ -n ${DBUS_SESSION_BUS_ADDRESS:-} ]]; then
     gsettings set org.gnome.desktop.interface gtk-theme rose-pine-moon-gtk
     gsettings set org.gnome.desktop.interface icon-theme rose-pine-moon-icons
-    gsettings set org.gnome.desktop.interface color-scheme default
+    gsettings set org.gnome.desktop.interface color-scheme prefer-dark
     gsettings set org.gnome.desktop.interface cursor-theme BreezeX-RosePine-Linux
     gsettings set org.gnome.desktop.interface cursor-size 24
 fi
