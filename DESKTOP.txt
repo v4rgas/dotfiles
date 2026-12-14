@@ -36,8 +36,9 @@ monitor, application and home-directory bindings in the full i3 config before
 using it on another computer. Restart open GTK applications after setup.
 
 GTK: rose-pine-moon-gtk. Icons: rose-pine-moon-icons. GTK4 imports the packaged
-Moon CSS. GTK's prefer-dark flag is off as required by the upstream theme;
-Moon itself is still a dark palette. Ghostty uses built-in Rose Pine Moon.
+Moon CSS. The desktop requests dark colors from apps. Keep the GTK 3
+dark variant off because it switches Moon to light colors.
+Ghostty uses built-in Rose Pine Moon.
 Rofi retains the small text-only layout. Bar stays at the top, with system
 stats and 14px right padding. Reload Ghostty using Ctrl+Shift+comma.
 
